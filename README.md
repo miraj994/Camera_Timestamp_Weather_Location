@@ -16,6 +16,14 @@ Aplikasi mobile berbasis **React Native (Expo SDK 58 + TypeScript)** untuk menga
 
 ---
 
+## Unduh Aplikasi (Android)
+
+[Unduh APK (GitHub Releases)](https://github.com/miraj994/Camera_Timestamp_Weather_Location/releases)
+
+Setelah diunduh, buka file APK di HP dan izinkan **instal dari sumber tidak dikenal** jika diminta.
+
+---
+
 ## Fitur Utama
 
 - **Kamera Live & Switch Kamera**: Mengambil foto dengan kamera belakang atau depan menggunakan `expo-camera` (`CameraView`).
@@ -36,6 +44,7 @@ Aplikasi mobile berbasis **React Native (Expo SDK 58 + TypeScript)** untuk menga
 - `react-native-view-shot` — menangkap tampilan foto + overlay stamp menjadi gambar
 - `react-native-safe-area-context` — penyesuaian area aman layar (notch/status bar)
 - [Open-Meteo API](https://open-meteo.com/) — data cuaca & suhu tanpa API key
+- EAS Build untuk membuat file APK Android
 
 ---
 
@@ -88,6 +97,7 @@ CameraTimestampWeatherLocation/
 ├── assets/               # Ikon & splash screen aplikasi
 ├── App.tsx               # Kode utama aplikasi (kamera, lokasi, cuaca, preview, simpan)
 ├── app.json              # Konfigurasi Expo & izin native
+├── eas.json              # Konfigurasi EAS Build (APK Android)
 ├── index.ts              # Entry point aplikasi
 ├── package.json          # Daftar dependensi dan script
 ├── tsconfig.json         # Konfigurasi TypeScript
