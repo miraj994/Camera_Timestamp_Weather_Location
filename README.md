@@ -46,8 +46,8 @@ Aplikasi mobile berbasis **React Native (Expo SDK 58 + TypeScript)** untuk menga
 - **Via Browser (ZIP):** Klik tombol **Code** → **Download ZIP** di halaman repositori GitHub ini, lalu ekstrak file ZIP tersebut.
 - **Via Git Clone:**
   ```bash
-  git clone https://github.com/miraj994/CameraTimestampWeatherLocation.git
-  cd CameraTimestampWeatherLocation
+  git clone https://github.com/miraj994/Camera_Timestamp_Weather_Location.git
+  cd Camera_Timestamp_Weather_Location
   ```
 
 ### 2. Instalasi Dependensi
