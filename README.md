@@ -6,13 +6,7 @@ Aplikasi mobile berbasis **React Native (Expo SDK 58 + TypeScript)** untuk menga
 
 ## Preview Aplikasi
 
-> **Catatan:** Tambahkan screenshot aplikasi secara manual ke folder `screenshots/` (misalnya `screenshots/camera.jpg` dan `screenshots/preview.jpg`), lalu hapus tanda komentar HTML di bawah ini.
-
-<!--
-| Tampilan Kamera & Overlay | Hasil Foto Ber-Watermark |
-| :---: | :---: |
-| ![Tampilan Kamera](./screenshots/camera.jpg) | ![Hasil Foto](./screenshots/preview.jpg) |
--->
+<img width="807" height="1600" alt="WhatsApp Image 2026-12-14 at 21 40 03" src="https://github.com/user-attachments/assets/3a6e69a5-13ec-4c5d-bed3-9e58cd3c0a35" />
 
 ---
 
