@@ -20,6 +20,28 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Izinkan aplikasi mengakses kamera untuk mengambil foto."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Izinkan aplikasi mengakses lokasi untuk menampilkan alamat dan cuaca."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Izinkan aplikasi menyimpan foto ke galeri.",
+          "savePhotosPermission": "Izinkan aplikasi menyimpan foto ke galeri.",
+          "granularPermissions": ["photo"]
+        }
+      ]
+    ]
   }
 }
